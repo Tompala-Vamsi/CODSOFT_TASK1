@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Tompala Vamsi, B.Sc. Computer Science student and aspiring web developer.">
+  <title>Tompala Vamsi | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav wrap" aria-label="Main navigation">
+    <a class="brand" href="#home">T<span>V</span>.</a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+<section class="hero wrap" id="home">
+  <div class="hero-copy">
+    <p class="eyebrow">B.SC. COMPUTER SCIENCE STUDENT</p>
+    <h1>Tompala<br><span>Vamsi.</span></h1>
+    <h2>Aspiring Web Developer</h2>
+    <p class="intro">I am building my skills in web development and enjoy creating clean, practical and responsive digital experiences. I believe in learning by doing and improving with every project.</p>
+    <div class="actions"><a class="button gold" href="#projects">View my work</a><a class="button outline" href="#contact">Contact me</a></div>
+  </div>
+  <div class="hero-art" aria-label="Decorative initials TV">
+    <div class="frame frame-one"></div><div class="frame frame-two"></div>
+    <div class="monogram">TV</div><p>FOCUS · CRAFT · GROWTH</p>
+  </div>
+</section>
+
+<section class="section wrap" id="about">
+  <p class="eyebrow">INTRODUCTION</p><h2>About <span>me</span></h2>
+  <div class="about-layout"><div class="gold-line"></div><div class="about-copy">
+    <p>I am Tompala Vamsi, a B.Sc. Computer Science student interested in web development and technology. I am developing my foundation in front-end development and learning through practical exercises and projects.</p>
+    <p>This portfolio is part of my CodSoft Web Development Internship work. It introduces me, outlines the technologies I am learning and provides a space to showcase projects as I complete them.</p>
+  </div></div>
+</section>
+
+<section class="section dark-section" id="skills"><div class="wrap">
+  <p class="eyebrow">MY TOOLKIT</p><h2>Skills &amp; <span>technologies</span></h2>
+  <div class="skills-grid">
+    <article class="skill-card"><span class="number">01</span><h3>HTML5</h3><p>Creating structured web pages with semantic markup.</p></article>
+    <article class="skill-card"><span class="number">02</span><h3>CSS3</h3><p>Styling interfaces and practising responsive layouts.</p></article>
+    <article class="skill-card"><span class="number">03</span><h3>JavaScript</h3><p>Learning programming fundamentals and interactivity.</p></article>
+    <article class="skill-card"><span class="number">04</span><h3>Git &amp; GitHub</h3><p>Practising version control and sharing code.</p></article>
+  </div>
+  <p class="note">Update this list to reflect the technologies you have actually studied and can explain.</p>
+</div></section>
+
+<section class="section wrap" id="projects">
+  <p class="eyebrow">SELECTED WORK</p><h2>Projects &amp; <span>practice</span></h2>
+  <div class="projects-grid">
+    <article class="project-card"><div class="project-visual visual-one"><span>01</span><b>PORTFOLIO</b></div><div class="project-content"><h3>Personal Portfolio Website</h3><p>A responsive personal website presenting my background, learning areas and selected work. Developed for the CodSoft internship.</p><small>HTML · CSS · JavaScript</small></div></article>
+    <article class="project-card"><div class="project-visual visual-two"><span>02</span><b>PROJECT</b></div><div class="project-content"><h3>[Add your project name]</h3><p>Replace this placeholder with a truthful description of a project you have completed, or remove this card if you have no second project yet.</p><small>[Technologies used]</small></div></article>
+    <article class="project-card"><div class="project-visual visual-three"><span>03</span><b>PROJECT</b></div><div class="project-content"><h3>[Add your project name]</h3><p>Describe what the project does, what you built and one thing you learned while working on it.</p><small>[Technologies used]</small></div></article>
+  </div>
+  <p class="note">Only present genuine work. Replace or remove all bracketed sample content before publishing.</p>
+</section>
+
+<section class="resume-section"><div class="wrap resume-layout">
+  <div><p class="eyebrow">BACKGROUND</p><h2>My resume</h2><p>Add your current resume PDF to this folder and name it <strong>resume.pdf</strong>.</p></div>
+  <a class="button gold" href="resume.pdf" download>Download resume <span>↓</span></a>
+</div></section>
+
+<section class="section wrap" id="contact">
+  <p class="eyebrow">GET IN TOUCH</p><h2>Let's <span>connect</span></h2>
+  <div class="contact-card"><p>Thank you for visiting my portfolio. I welcome learning opportunities and conversations about technology and web development.</p>
+    <p><strong>Email</strong><br><a href="mailto:YOUR_EMAIL@example.com">tompalavamsi7@gmail.com</a></p>
+    <p><strong>Phone</strong><br>8978564535</p>
+    <div class="social-links"><a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
+    <p class="note">Replace the sample email and profile links with your real details.</p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap footer-inner"><span>© 2026 Tompala Vamsi</span><span>Built with care and code.</span></div></footer>
+<script>
+const menuButton = document.querySelector(".menu-toggle");
+const navigation = document.querySelector(".nav-links");
+menuButton.addEventListener("click", () => {
+  const open = navigation.classList.toggle("open");
+  menuButton.setAttribute("aria-expanded", String(open));
+  menuButton.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
+});
+navigation.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+  navigation.classList.remove("open");
+  menuButton.setAttribute("aria-expanded", "false");
+}));
+</script>
+</body>
+</html>
